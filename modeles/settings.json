@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env*)",
+      "Read(!.env.example)",
+      "Edit(**/.env*)",
+      "Bash(ssh *)",
+      "Bash(scp *)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ]
+  }
+}
